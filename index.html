@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashSearch - Instant AI Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="search-palette" id="searchPalette">
+
+        <div class="input-row">
+            <span class="spark-icon">✨</span>
+            <input type="text" id="aiSearchInput" placeholder="Ask anything..." autocomplete="off" autofocus>
+            <span class="shortcut-badge">Esc to clear</span>
+        </div>
+
+        <div class="answer-viewport hidden" id="answerViewport">
+            <div class="response-text" id="responseText"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
